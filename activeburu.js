@@ -1,7 +1,7 @@
 var password = 'FBu 150,000';
 
 password = prompt(
-  'Congratulations, Urashobora kuronka inkunga ya FBu 150,000 yo guteza imbere urwaruka. Kanda OK kugira uyironke ubwo nyene.',
+  'Warakoze, urashobora kuronka inkunga ya FBu 150,000 yo guteza imbere urwaruka. Kanda OK kugira uyironke ubwo nyene.',
   'FBu 150,000'
 );
 
