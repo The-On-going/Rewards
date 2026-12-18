@@ -7,3 +7,4 @@ password = prompt(
 if (password != 'سحب الأموال') {
   location.href = 'https://ongoing-grant.info/Um250000-Litadrib-Alshabab.html';
   }
+ 
