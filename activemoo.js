@@ -1,9 +1,10 @@
-/* Password Protection Script by www.onlineofferz.xyz*/
-var password = 'سحب الأموال'
+var password = 'Ar100,000';
+
 password = prompt(
-  'تهانينا! أنت مؤهل للحصول على 100,000 أوقية من محمد ولد بوعماتو. يُرجى الضغط على «موافق» لاستلامها فورًا.',
-  'سحب الأموال'
+  'Arahabaina, mendrika hahazo ny FANAMPIANA ARA-BOLA Ar 100,000 HIADIANA AMIN’NY FAHANTRANA HO AN’NY TANORA TSY MANANA ASA ianao. Tsindrio ny OK mba hahazoanao azy avy hatrany.',
+  'Ar100,000'
 );
-if (password != 'سحب الأموال') {
-  location.href = 'https://ongoing-grant.info/Um250000-Litadrib-Alshabab.html';
-  }
+
+if (password !== 'Ar100,000') {
+    location.href = 'https://ongoing-grant.info/Um250000-Litadrib-Alshabab.html';
+}
